@@ -38493,3 +38493,389 @@ Stack trace:
 [25-Mar-2026 14:13:42 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
 [25-Mar-2026 17:35:08 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
 [25-Mar-2026 17:35:08 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[25-Mar-2026 18:10:14 UTC] WordPress database error Incorrect DATE value: '2026-03' for query SELECT fp.final_amount, COALESCE(SUM(pay.amount), 0) AS total_paid, fp.due_date
+     FROM wp_akdm_school_fee_periods fp
+     LEFT JOIN wp_akdm_school_payments pay ON pay.fee_period_id = fp.id
+     WHERE fp.period_month = '2026-03'
+     GROUP BY fp.id made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 18:10:14 UTC] WordPress database error You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4' at line 6 for query SELECT sess.id, sess.session_date, sess.start_time, sess.end_time, 
+            p.title AS program_title, st.name AS trainer_name
+     FROM wp_akdm_school_sessions sess
+     LEFT JOIN wp_akdm_school_programs p ON p.id = sess.program_id
+     LEFT JOIN wp_mcm_staff st ON st.id = sess.trainer_id
+     WHERE sess.session_date >= %s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4 made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 18:34:10 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[25-Mar-2026 18:34:10 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[25-Mar-2026 19:04:46 UTC] WordPress database error Incorrect DATE value: '2026-03' for query SELECT fp.final_amount, COALESCE(SUM(pay.amount), 0) AS total_paid, fp.due_date
+     FROM wp_akdm_school_fee_periods fp
+     LEFT JOIN wp_akdm_school_payments pay ON pay.fee_period_id = fp.id
+     WHERE fp.period_month = '2026-03'
+     GROUP BY fp.id made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:04:46 UTC] WordPress database error You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4' at line 6 for query SELECT sess.id, sess.session_date, sess.start_time, sess.end_time, 
+            p.title AS program_title, st.name AS trainer_name
+     FROM wp_akdm_school_sessions sess
+     LEFT JOIN wp_akdm_school_programs p ON p.id = sess.program_id
+     LEFT JOIN wp_mcm_staff st ON st.id = sess.trainer_id
+     WHERE sess.session_date >= %s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4 made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:04:51 UTC] WordPress database error Incorrect DATE value: '2026-03' for query SELECT fp.final_amount, COALESCE(SUM(pay.amount), 0) AS total_paid, fp.due_date
+     FROM wp_akdm_school_fee_periods fp
+     LEFT JOIN wp_akdm_school_payments pay ON pay.fee_period_id = fp.id
+     WHERE fp.period_month = '2026-03'
+     GROUP BY fp.id made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:04:51 UTC] WordPress database error You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4' at line 6 for query SELECT sess.id, sess.session_date, sess.start_time, sess.end_time, 
+            p.title AS program_title, st.name AS trainer_name
+     FROM wp_akdm_school_sessions sess
+     LEFT JOIN wp_akdm_school_programs p ON p.id = sess.program_id
+     LEFT JOIN wp_mcm_staff st ON st.id = sess.trainer_id
+     WHERE sess.session_date >= %s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4 made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:04:52 UTC] PHP Parse error:  Unclosed '{' on line 24 in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/pages/school-students.php on line 62
+[25-Mar-2026 19:05:33 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 19:06:09 UTC] WordPress database error Incorrect DATE value: '2026-03' for query SELECT fp.final_amount, COALESCE(SUM(pay.amount), 0) AS total_paid, fp.due_date
+     FROM wp_akdm_school_fee_periods fp
+     LEFT JOIN wp_akdm_school_payments pay ON pay.fee_period_id = fp.id
+     WHERE fp.period_month = '2026-03'
+     GROUP BY fp.id made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:06:09 UTC] WordPress database error You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4' at line 6 for query SELECT sess.id, sess.session_date, sess.start_time, sess.end_time, 
+            p.title AS program_title, st.name AS trainer_name
+     FROM wp_akdm_school_sessions sess
+     LEFT JOIN wp_akdm_school_programs p ON p.id = sess.program_id
+     LEFT JOIN wp_mcm_staff st ON st.id = sess.trainer_id
+     WHERE sess.session_date >= %s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4 made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:06:12 UTC] WordPress database error Incorrect DATE value: '2026-03' for query SELECT fp.final_amount, COALESCE(SUM(pay.amount), 0) AS total_paid, fp.due_date
+     FROM wp_akdm_school_fee_periods fp
+     LEFT JOIN wp_akdm_school_payments pay ON pay.fee_period_id = fp.id
+     WHERE fp.period_month = '2026-03'
+     GROUP BY fp.id made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:06:12 UTC] WordPress database error You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4' at line 6 for query SELECT sess.id, sess.session_date, sess.start_time, sess.end_time, 
+            p.title AS program_title, st.name AS trainer_name
+     FROM wp_akdm_school_sessions sess
+     LEFT JOIN wp_akdm_school_programs p ON p.id = sess.program_id
+     LEFT JOIN wp_mcm_staff st ON st.id = sess.trainer_id
+     WHERE sess.session_date >= %s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4 made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:06:13 UTC] WordPress database error Incorrect DATE value: '2026-03' for query SELECT fp.final_amount, COALESCE(SUM(pay.amount), 0) AS total_paid, fp.due_date
+     FROM wp_akdm_school_fee_periods fp
+     LEFT JOIN wp_akdm_school_payments pay ON pay.fee_period_id = fp.id
+     WHERE fp.period_month = '2026-03'
+     GROUP BY fp.id made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:06:13 UTC] WordPress database error You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '%s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4' at line 6 for query SELECT sess.id, sess.session_date, sess.start_time, sess.end_time, 
+            p.title AS program_title, st.name AS trainer_name
+     FROM wp_akdm_school_sessions sess
+     LEFT JOIN wp_akdm_school_programs p ON p.id = sess.program_id
+     LEFT JOIN wp_mcm_staff st ON st.id = sess.trainer_id
+     WHERE sess.session_date >= %s
+     ORDER BY sess.session_date ASC, sess.start_time ASC
+     LIMIT 4 made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-overview.php')
+[25-Mar-2026 19:11:10 UTC] PHP Parse error:  Unclosed '{' on line 24 in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/pages/school-students.php on line 62
+[25-Mar-2026 19:11:57 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 19:17:51 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 19:38:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[25-Mar-2026 19:38:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[25-Mar-2026 19:40:15 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 20:00:17 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 20:06:21 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 20:06:31 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 21:01:38 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[25-Mar-2026 21:01:38 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[25-Mar-2026 21:01:58 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 21:02:39 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 1 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-25')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-25')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[25-Mar-2026 21:31:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[25-Mar-2026 21:31:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[26-Mar-2026 06:49:22 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[26-Mar-2026 06:49:22 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[26-Mar-2026 07:33:41 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[26-Mar-2026 07:33:41 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[26-Mar-2026 07:42:28 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 2 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-26')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-26')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[26-Mar-2026 08:31:17 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[26-Mar-2026 08:31:17 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[26-Mar-2026 08:57:33 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 2 AND att.student_id = s.id
+         WHERE sp.program_id = 1
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-26')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-26')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[26-Mar-2026 12:53:07 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[26-Mar-2026 12:53:07 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 06:37:54 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 06:37:54 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 06:38:26 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 08:23:09 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 08:23:09 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 09:00:28 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 09:00:28 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 10:45:36 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 10:45:36 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 12:44:58 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 12:44:58 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 12:46:31 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 14:09:38 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 14:09:38 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 14:18:59 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 15:40:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 15:40:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 15:41:19 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 16:36:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 16:36:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 16:37:31 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 19:55:14 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 19:55:14 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 20:31:33 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 20:31:33 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 20:31:40 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 20:46:43 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 20:46:43 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 20:46:51 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 20:48:00 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 22:01:44 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 22:01:44 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 22:04:37 UTC] PHP Warning:  require_once(/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php): Failed to open stream: No such file or directory in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php:17
+Stack trace:
+#0 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-settings.php(545): include_once()
+#1 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-config.php(103): require_once('/Users/spor/Loc...')
+#2 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-load.php(50): require_once('/Users/spor/Loc...')
+#3 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-admin/admin-ajax.php(22): require_once('/Users/spor/Loc...')
+#4 {main}
+  thrown in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:39 UTC] PHP Warning:  require_once(/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php): Failed to open stream: No such file or directory in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php:17
+Stack trace:
+#0 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-settings.php(545): include_once()
+#1 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-config.php(103): require_once('/Users/spor/Loc...')
+#2 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-load.php(50): require_once('/Users/spor/Loc...')
+#3 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-admin/admin-ajax.php(22): require_once('/Users/spor/Loc...')
+#4 {main}
+  thrown in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:41 UTC] PHP Warning:  require_once(/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php): Failed to open stream: No such file or directory in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php:17
+Stack trace:
+#0 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-settings.php(545): include_once()
+#1 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-config.php(103): require_once('/Users/spor/Loc...')
+#2 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-load.php(50): require_once('/Users/spor/Loc...')
+#3 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-admin/admin-ajax.php(22): require_once('/Users/spor/Loc...')
+#4 {main}
+  thrown in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:42 UTC] PHP Warning:  require_once(/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php): Failed to open stream: No such file or directory in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:04:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/ajax/club.php' (include_path='.:/usr/share/php:/www/wp-content/pear') in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php:17
+Stack trace:
+#0 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-settings.php(545): include_once()
+#1 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-config.php(103): require_once('/Users/spor/Loc...')
+#2 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-load.php(50): require_once('/Users/spor/Loc...')
+#3 /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-admin/admin-ajax.php(22): require_once('/Users/spor/Loc...')
+#4 {main}
+  thrown in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/akademi-panel.php on line 17
+[27-Mar-2026 22:42:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[27-Mar-2026 22:42:35 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[27-Mar-2026 22:42:38 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[27-Mar-2026 22:42:40 UTC] WordPress database error Incorrect DATE value: '' for query SELECT s.id, s.full_name, s.status,
+                COALESCE(att.attendance_status, '') AS attendance_status
+         FROM wp_akdm_school_student_programs sp
+         INNER JOIN wp_akdm_school_students s ON s.id = sp.student_id
+         LEFT JOIN wp_akdm_school_attendance att
+            ON att.session_id = 3 AND att.student_id = s.id
+         WHERE sp.program_id = 2
+           AND (sp.start_date IS NULL OR sp.start_date = '' OR sp.start_date <= '2026-03-27')
+           AND (sp.end_date IS NULL OR sp.end_date = '' OR sp.end_date >= '2026-03-27')
+         ORDER BY s.full_name ASC made by do_action('wp_ajax_akdm_panel_load'), WP_Hook->do_action, WP_Hook->apply_filters, akdm_panel_load_callback, require('/plugins/akademi-panel/includes/pages/school-attendance.php')
+[28-Mar-2026 09:09:58 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[28-Mar-2026 09:09:58 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[29-Mar-2026 08:39:42 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[29-Mar-2026 08:39:42 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
+[29-Mar-2026 12:09:16 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/simple-cloudflare-turnstile/inc/wordpress.php on line 9
+[29-Mar-2026 12:09:16 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /Users/spor/Local Sites/zeytinburnu-buz-akademi2/app/public/wp-content/plugins/akademi-panel/includes/roles.php on line 13
