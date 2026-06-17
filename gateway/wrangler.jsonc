@@ -1,0 +1,25 @@
+{
+  "$schema": "../web/node_modules/wrangler/config-schema.json",
+  "main": "src/index.ts",
+  "name": "zeytinburnu-buz-akademi-gateway",
+  "compatibility_date": "2026-06-16",
+  "services": [
+    {
+      "binding": "PUBLIC_SITE",
+      "service": "zeytinburnu-buz-akademi-public"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "zeytinburnubuzakademi.com/*",
+      "zone_id": "63cbc5dedd0b2109e90553dbdd289b89"
+    },
+    {
+      "pattern": "www.zeytinburnubuzakademi.com/*",
+      "zone_id": "63cbc5dedd0b2109e90553dbdd289b89"
+    }
+  ]
+}

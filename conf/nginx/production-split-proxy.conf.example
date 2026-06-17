@@ -1,0 +1,87 @@
+upstream zba_public_site {
+    server 127.0.0.1:3000;
+    keepalive 32;
+}
+
+upstream zba_wordpress_origin {
+    server 127.0.0.1:8080;
+    keepalive 32;
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name zeytinburnubuzakademi.com www.zeytinburnubuzakademi.com;
+
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name zeytinburnubuzakademi.com www.zeytinburnubuzakademi.com;
+
+    # ssl_certificate /etc/letsencrypt/live/zeytinburnubuzakademi.com/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/zeytinburnubuzakademi.com/privkey.pem;
+
+    client_max_body_size 32m;
+
+    proxy_http_version 1.1;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+
+    # Legacy panel alias redirects into the new Next.js admin panel.
+    location ~ ^/akademi-panel(?<suffix>/.*)?$ {
+        return 308 /admin-panel$suffix$is_args$args;
+    }
+
+    location ^~ /wp-admin {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location = /wp-login.php {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location = /wp-cron.php {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location ^~ /wp-content {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location ^~ /wp-includes {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location ^~ /wp-json {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location = /xmlrpc.php {
+        proxy_pass http://zba_wordpress_origin;
+    }
+
+    location = /favicon.ico {
+        proxy_pass http://zba_public_site;
+    }
+
+    location = /robots.txt {
+        proxy_pass http://zba_public_site;
+    }
+
+    location = /sitemap.xml {
+        proxy_pass http://zba_public_site;
+    }
+
+    # Public routes, admin panel and auth endpoints are served by Next.js.
+    location / {
+        proxy_cache_bypass $http_upgrade;
+        proxy_pass http://zba_public_site;
+    }
+}
